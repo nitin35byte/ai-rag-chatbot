@@ -1,0 +1,5 @@
+how to run -
+    un backedn - uvicorn api:app --reload
+
+run ui 
+    uvicorn api:app --reload
